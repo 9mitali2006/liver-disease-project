@@ -127,7 +127,7 @@ with predict:
         for color, (name, model) in zip(colors, data["models"].items()):
             answer, score, width = "Awaiting prediction", "—", 0
             if st.session_state.show:
-                answer = "Disease" if model.predict(sample)[0] else "No disease"
+                answer = "Class 1 - Liver Disease" if model.predict(sample)[0] else "Class 0 - No Liver Disease"
                 answers.append(answer)
                 width = model.predict_proba(sample)[0, 1] * 100
                 score = f"{width:.1f}%"
