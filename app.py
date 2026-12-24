@@ -13,16 +13,59 @@ def load_models():
 data = load_models()
 st.markdown("""
 <style>
-.block-container {max-width:1120px;padding-top:4.2rem}
-.banner {background:radial-gradient(circle at 90% 120%,#318e88,transparent 45%),#123345;
-padding:25px 30px;border-radius:18px;color:white;margin-bottom:10px}
-.banner small {color:#a8e7d6;letter-spacing:2px;font-weight:600}
-.banner h1 {color:white;font-size:clamp(24px,4vw,36px);padding:6px 0}
-.result {padding:20px 24px;border-radius:16px;background:#f1f7f6;color:#153647}
-.track {height:9px;border-radius:8px;background:#dce5e6;margin:10px 0}
+.stApp {
+    background-color: #FAF9F6;
+    color: #333333;
+}
+
+header {
+    background-color: #FAF9F6 !important;
+}
+
+.block-container {
+    max-width: 1050px;
+    padding-top: 3rem;
+}
+
+h1, h2, h3, p, label {
+    color: #333333 !important;
+}
+
+.result {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #DDDDDD;
+    color: #333333;
+}
+
+.track {
+    height: 8px;
+    background-color: #E5E5E5;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+
+.stButton button {
+    background-color: #52796F;
+    color: white;
+    border-radius: 6px;
+    border: none;
+}
+
+.stButton button p {
+    color: white !important;
+}
 </style>
-<div class="banner"><small>AI & DATA SCIENCE &nbsp; / &nbsp; CLASSIFICATION</small>
-<h1>Liver Disease Prediction</h1>Compare two models using the same lab values.</div>
+
+<h1 style="text-align:center; font-size:32px;">
+Liver Disease Prediction
+</h1>
+
+<p style="text-align:center; font-size:16px;">
+Logistic Regression and Decision Tree
+</p>
+<hr>
 """, unsafe_allow_html=True)
 st.caption("Classroom demo only. Use fictional values. These predictions cannot diagnose or rule out disease.")
 predict, compare = st.tabs(["Prediction", "Model comparison"])
